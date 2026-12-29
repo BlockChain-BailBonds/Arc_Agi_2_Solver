@@ -1,0 +1,15 @@
+{
+  "format": "918.compute-alphabet",
+  "version": 1,
+  "entry": "Κ",
+  "definitions": {
+    "Κ": {
+      "kind": "expr",
+      "source": "(λ (γ) (ℳ (λ (ρ) (ℳ (λ (ξ) (? (< ξ 0) 0 (? (< 9 ξ) 9 ξ))) ρ)) γ))",
+      "meta": {}
+    }
+  },
+  "meta": {
+    "project": "Arc_Agi_2_Solver"
+  }
+}
